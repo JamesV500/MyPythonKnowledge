@@ -1,0 +1,24 @@
+#MyMadlibsGame_Version_1.0
+
+
+print("Welcome to my Madlibs Game, let's start by writing 3 ADJECTIVES: ")
+
+adjective1 = input("Enter an ADJECTIVE: ")
+adjective2 = input("Enter another an ADJECTIVE: ")
+adjective3 = input("Enter just one more an ADJECTIVE: ")
+
+noun1 = input("Enter a NOUN: ")
+noun2 = input("Enter another NOUN: ")
+noun3 = input("Enter just one more NOUN: ")
+
+verb1 = input("Enter a VERB: ")
+verb2 = input("Enter another VERB: ")
+verb3 = input("Enter just one more VERB (starting with ""do""): ")
+
+print("*Commander J speaks:*")
+print(f"Hello agent {noun1}, *argh* you looks {adjective1}... Anyway, we've been waiting for you since {noun2}'s {verb1},")
+print(f"now the world is {adjective2} because {noun3} was working with {noun2}. We need you to {verb2} them using your {adjective3}")
+print(f"skills... And don't forget to {verb3} at the restaurant.")
+
+print(f"*{noun1} speaks:*")
+print("Roger that.")
